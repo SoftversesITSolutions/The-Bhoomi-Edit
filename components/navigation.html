@@ -1,0 +1,250 @@
+<!-- Vasthram — Shared Navigation Component
+     Injected by static/js/components.js into <div id="navbar-placeholder"></div>
+     Restructured information architecture: Home, Shop Sarees ▼, Collections ▼,
+     Shop by Fabric ▼, Journal, About Us, Contact. Right: Search, Wishlist, Account ▼, Cart. -->
+
+<!-- Announcement Bar -->
+<div class="announcement-bar">
+  Free shipping on orders above &#8377;2,500 &nbsp;·&nbsp; <a href="products.html">Shop our new arrivals</a>
+</div>
+
+<!-- Site Header -->
+<header class="site-header">
+  <div class="header-inner">
+    <a href="index.html" class="header-logo" aria-label="The Bhoomi Edit home">
+      <img src="static/images/LOGO.png" alt="The Bhoomi Edit" class="header-logo-img" width="200" height="60">
+    </a>
+
+    <nav class="header-nav" aria-label="Main navigation">
+
+      <a href="index.html" data-nav-link="index.html">Home</a>
+
+      <!-- Shop Sarees Dropdown -->
+      <div class="nav-item nav-item--dropdown" data-nav-dropdown>
+        <button type="button" class="nav-trigger" aria-haspopup="true" aria-expanded="false">
+          Shop Sarees
+          <svg class="nav-chevron" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+        </button>
+        <div class="nav-panel" role="menu" aria-label="Shop Sarees">
+          <a href="products.html" role="menuitem" class="nav-panel-feature">All Sarees</a>
+          <div class="nav-panel-divider"></div>
+          <div class="nav-panel-group">
+            <a href="products.html?cat=everyday-wear" role="menuitem">Everyday Wear</a>
+            <a href="products.html?cat=minimal-festive" role="menuitem">Minimal Festive</a>
+            <a href="products.html?cat=office-elegance" role="menuitem">Office Elegance</a>
+            <a href="products.html?cat=soft-pastels" role="menuitem">Soft Pastels</a>
+            <a href="products.html?cat=handloom-edit" role="menuitem">Handloom Edit</a>
+            <a href="products.html?cat=printed-sarees" role="menuitem">Printed Sarees</a>
+            <a href="products.html?cat=solid-shades" role="menuitem">Solid Shades</a>
+          </div>
+          <div class="nav-panel-divider"></div>
+          <div class="nav-panel-group">
+            <a href="products.html?filter=new" role="menuitem">New Arrivals</a>
+            <a href="products.html?filter=best-sellers" role="menuitem">Best Sellers</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Collections Dropdown -->
+      <div class="nav-item nav-item--dropdown" data-nav-dropdown>
+        <button type="button" class="nav-trigger" aria-haspopup="true" aria-expanded="false">
+          Collections
+          <svg class="nav-chevron" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+        </button>
+        <div class="nav-panel" role="menu" aria-label="Collections">
+          <p class="nav-panel-eyebrow">Editorial Edits</p>
+          <div class="nav-panel-group">
+            <a href="products.html?col=summer-cotton-edit" role="menuitem">Summer Cotton Edit</a>
+            <a href="products.html?col=earthy-tones" role="menuitem">Earthy Tones</a>
+            <a href="products.html?col=quiet-celebrations" role="menuitem">Quiet Celebrations</a>
+            <a href="products.html?col=soft-pastels" role="menuitem">Soft Pastels</a>
+            <a href="products.html?col=timeless-handloom" role="menuitem">Timeless Handloom</a>
+            <a href="products.html?col=everyday-grace" role="menuitem">Everyday Grace</a>
+            <a href="products.html?col=minimal-festive-edit" role="menuitem">Minimal Festive Edit</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Shop by Fabric Dropdown -->
+      <div class="nav-item nav-item--dropdown" data-nav-dropdown>
+        <button type="button" class="nav-trigger" aria-haspopup="true" aria-expanded="false">
+          Shop by Fabric
+          <svg class="nav-chevron" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+        </button>
+        <div class="nav-panel" role="menu" aria-label="Shop by Fabric">
+          <p class="nav-panel-eyebrow">By the Weave</p>
+          <div class="nav-panel-group">
+            <a href="products.html?fabric=cotton" role="menuitem">Cotton Sarees</a>
+            <a href="products.html?fabric=linen" role="menuitem">Linen Sarees</a>
+            <a href="products.html?fabric=mul-cotton" role="menuitem">Mul Cotton</a>
+            <a href="products.html?fabric=handloom-cotton" role="menuitem">Handloom Cotton</a>
+            <a href="products.html?fabric=organza" role="menuitem">Organza</a>
+            <a href="products.html?fabric=silk-blends" role="menuitem">Silk Blends</a>
+          </div>
+        </div>
+      </div>
+
+      <a href="#journal" data-nav-link="journal">Journal</a>
+      <a href="#about" data-nav-link="about">About Us</a>
+      <a href="contact.html" data-nav-link="contact.html">Contact</a>
+    </nav>
+
+    <div class="header-actions">
+
+      <!-- Search trigger -->
+      <button type="button" class="btn-search" aria-label="Search" data-search-open>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m16 16 5 5"/></svg>
+      </button>
+
+      <!-- Wishlist -->
+      <a href="#wishlist" class="btn-wishlist" aria-label="Wishlist">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+      </a>
+
+      <!-- Account dropdown -->
+      <div class="nav-item nav-item--dropdown nav-item--account" data-nav-dropdown>
+        <button type="button" class="btn-account nav-trigger nav-trigger--icon" aria-label="Account" aria-haspopup="true" aria-expanded="false">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg>
+        </button>
+        <div class="nav-panel nav-panel--right nav-panel--account" role="menu" aria-label="Account menu">
+          <p class="nav-panel-eyebrow">Welcome</p>
+          <div class="nav-panel-group">
+            <a href="auth.html" role="menuitem">Sign In</a>
+            <a href="auth.html#signup" role="menuitem">Create Account</a>
+          </div>
+          <div class="nav-panel-divider"></div>
+          <div class="nav-panel-group">
+            <a href="#track-order" role="menuitem">Track Order</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Cart -->
+      <a href="cart.html" class="cart-count" aria-label="Shopping cart" data-nav-cart>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4ZM3 6h18M16 10a4 4 0 0 1-8 0"/></svg>
+        <span data-cart-badge>0</span>
+      </a>
+
+      <!-- Mobile menu toggle -->
+      <button type="button" class="btn-menu" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-nav">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h18M3 12h18M3 17h18"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<!-- Search Overlay -->
+<div class="search-overlay" data-search-overlay aria-hidden="true">
+  <div class="search-overlay-backdrop" data-search-close></div>
+  <div class="search-overlay-panel" role="dialog" aria-modal="true" aria-label="Search the store">
+    <form class="search-overlay-form" action="products.html" method="get" role="search">
+      <svg class="search-overlay-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m16 16 5 5"/></svg>
+      <label for="site-search" class="sr-only">Search</label>
+      <input type="search" id="site-search" name="q" placeholder="Search sarees, weaves, stories…" autocomplete="off" data-search-input>
+      <button type="button" class="search-overlay-close" data-search-close aria-label="Close search">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg>
+      </button>
+    </form>
+    <div class="search-overlay-quick">
+      <span class="search-overlay-quick-label">Popular</span>
+      <a href="products.html?filter=new">New Arrivals</a>
+      <a href="products.html?fabric=cotton">Cotton</a>
+      <a href="products.html?fabric=linen">Linen</a>
+      <a href="products.html?col=quiet-celebrations">Quiet Celebrations</a>
+      <a href="products.html?col=handloom-edit">Handloom</a>
+    </div>
+  </div>
+</div>
+
+<!-- Mobile Nav Drawer (slides from right) -->
+<div class="mobile-nav" id="mobile-nav" aria-hidden="true">
+  <div class="mobile-nav-overlay"></div>
+  <div class="mobile-nav-panel" role="dialog" aria-label="Navigation menu">
+
+    <!-- Drawer header: brand + close -->
+    <div class="mobile-nav-header">
+      <a href="index.html" class="mobile-nav-brand" aria-label="The Bhoomi Edit home">
+        <img src="static/images/LOGO.png" alt="The Bhoomi Edit" class="mobile-nav-logo">
+      </a>
+      <button type="button" class="mobile-nav-close-btn" aria-label="Close menu">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg>
+      </button>
+    </div>
+
+    <!-- Primary navigation -->
+    <nav class="mobile-nav-links" aria-label="Mobile navigation">
+      <a href="index.html" class="mobile-nav-link">Home</a>
+
+      <div class="mobile-nav-group" data-mobile-accordion>
+        <button type="button" class="mobile-nav-link mobile-nav-toggle" aria-expanded="false">
+          <span>Shop Sarees</span>
+          <svg class="mobile-nav-plus" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
+        </button>
+        <div class="mobile-nav-sub" hidden>
+          <a href="products.html">All Sarees</a>
+          <a href="products.html?cat=everyday-wear">Everyday Wear</a>
+          <a href="products.html?cat=minimal-festive">Minimal Festive</a>
+          <a href="products.html?cat=office-elegance">Office Elegance</a>
+          <a href="products.html?cat=soft-pastels">Soft Pastels</a>
+          <a href="products.html?cat=handloom-edit">Handloom Edit</a>
+          <a href="products.html?cat=printed-sarees">Printed Sarees</a>
+          <a href="products.html?cat=solid-shades">Solid Shades</a>
+          <a href="products.html?filter=new">New Arrivals</a>
+          <a href="products.html?filter=best-sellers">Best Sellers</a>
+        </div>
+      </div>
+
+      <div class="mobile-nav-group" data-mobile-accordion>
+        <button type="button" class="mobile-nav-link mobile-nav-toggle" aria-expanded="false">
+          <span>Collections</span>
+          <svg class="mobile-nav-plus" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
+        </button>
+        <div class="mobile-nav-sub" hidden>
+          <a href="products.html?col=summer-cotton-edit">Summer Cotton Edit</a>
+          <a href="products.html?col=earthy-tones">Earthy Tones</a>
+          <a href="products.html?col=quiet-celebrations">Quiet Celebrations</a>
+          <a href="products.html?col=soft-pastels">Soft Pastels</a>
+          <a href="products.html?col=timeless-handloom">Timeless Handloom</a>
+          <a href="products.html?col=everyday-grace">Everyday Grace</a>
+          <a href="products.html?col=minimal-festive-edit">Minimal Festive Edit</a>
+        </div>
+      </div>
+
+      <div class="mobile-nav-group" data-mobile-accordion>
+        <button type="button" class="mobile-nav-link mobile-nav-toggle" aria-expanded="false">
+          <span>Shop by Fabric</span>
+          <svg class="mobile-nav-plus" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
+        </button>
+        <div class="mobile-nav-sub" hidden>
+          <a href="products.html?fabric=cotton">Cotton Sarees</a>
+          <a href="products.html?fabric=linen">Linen Sarees</a>
+          <a href="products.html?fabric=mul-cotton">Mul Cotton</a>
+          <a href="products.html?fabric=handloom-cotton">Handloom Cotton</a>
+          <a href="products.html?fabric=organza">Organza</a>
+          <a href="products.html?fabric=silk-blends">Silk Blends</a>
+        </div>
+      </div>
+
+      <a href="#journal" class="mobile-nav-link">Journal</a>
+      <a href="#about" class="mobile-nav-link">About Us</a>
+      <a href="contact.html" class="mobile-nav-link">Contact</a>
+    </nav>
+
+    <!-- Utility links: account / wishlist -->
+    <div class="mobile-nav-utility">
+      <a href="#wishlist" class="mobile-nav-utility-link">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+        Wishlist
+      </a>
+      <a href="auth.html" class="mobile-nav-utility-link">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg>
+        My Account
+      </a>
+      <a href="#track-order" class="mobile-nav-utility-link">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h13v10H3zM16 10h4l1 2v5h-5z"/><circle cx="6" cy="18" r="2"/><circle cx="18" cy="18" r="2"/></svg>
+        Track Order
+      </a>
+    </div>
+
+  </div>
+</div>

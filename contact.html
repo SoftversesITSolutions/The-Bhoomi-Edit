@@ -1,0 +1,729 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us — The Bhoomi Edit</title>
+  <meta name="description" content="Reach out to The Bhoomi Edit. Whether you need help choosing a saree, have an order question, or just want to say hello — we'd love to hear from you.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="static/css/styles.css">
+  <link rel="stylesheet" href="static/css/contact.css">
+</head>
+<body>
+
+  <!-- Shared navigation -->
+  <div id="navbar-placeholder">
+  <!-- Vasthram — Shared Navigation Component
+       Injected by static/js/components.js into <div id="navbar-placeholder"></div>
+       Restructured information architecture: Home, Shop Sarees ▼, Collections ▼,
+       Shop by Fabric ▼, Journal, About Us, Contact. Right: Search, Wishlist, Account ▼, Cart. -->
+
+  <!-- Announcement Bar -->
+  <div class="announcement-bar">
+    Free shipping on orders above &#8377;2,500 &nbsp;·&nbsp; <a href="products.html">Shop our new arrivals</a>
+  </div>
+
+  <!-- Site Header -->
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="index.html" class="header-logo" aria-label="The Bhoomi Edit home">
+        <img src="static/images/LOGO.png" alt="The Bhoomi Edit" class="header-logo-img" width="200" height="60">
+      </a>
+
+      <nav class="header-nav" aria-label="Main navigation">
+
+        <a href="index.html" data-nav-link="index.html">Home</a>
+
+        <!-- Shop Sarees Dropdown -->
+        <div class="nav-item nav-item--dropdown" data-nav-dropdown>
+          <button type="button" class="nav-trigger" aria-haspopup="true" aria-expanded="false">
+            Shop Sarees
+            <svg class="nav-chevron" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+          </button>
+          <div class="nav-panel" role="menu" aria-label="Shop Sarees">
+            <a href="products.html" role="menuitem" class="nav-panel-feature">All Sarees</a>
+            <div class="nav-panel-divider"></div>
+            <div class="nav-panel-group">
+              <a href="products.html?cat=everyday-wear" role="menuitem">Everyday Wear</a>
+              <a href="products.html?cat=minimal-festive" role="menuitem">Minimal Festive</a>
+              <a href="products.html?cat=office-elegance" role="menuitem">Office Elegance</a>
+              <a href="products.html?cat=soft-pastels" role="menuitem">Soft Pastels</a>
+              <a href="products.html?cat=handloom-edit" role="menuitem">Handloom Edit</a>
+              <a href="products.html?cat=printed-sarees" role="menuitem">Printed Sarees</a>
+              <a href="products.html?cat=solid-shades" role="menuitem">Solid Shades</a>
+            </div>
+            <div class="nav-panel-divider"></div>
+            <div class="nav-panel-group">
+              <a href="products.html?filter=new" role="menuitem">New Arrivals</a>
+              <a href="products.html?filter=best-sellers" role="menuitem">Best Sellers</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Collections Dropdown -->
+        <div class="nav-item nav-item--dropdown" data-nav-dropdown>
+          <button type="button" class="nav-trigger" aria-haspopup="true" aria-expanded="false">
+            Collections
+            <svg class="nav-chevron" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+          </button>
+          <div class="nav-panel" role="menu" aria-label="Collections">
+            <p class="nav-panel-eyebrow">Editorial Edits</p>
+            <div class="nav-panel-group">
+              <a href="products.html?col=summer-cotton-edit" role="menuitem">Summer Cotton Edit</a>
+              <a href="products.html?col=earthy-tones" role="menuitem">Earthy Tones</a>
+              <a href="products.html?col=quiet-celebrations" role="menuitem">Quiet Celebrations</a>
+              <a href="products.html?col=soft-pastels" role="menuitem">Soft Pastels</a>
+              <a href="products.html?col=timeless-handloom" role="menuitem">Timeless Handloom</a>
+              <a href="products.html?col=everyday-grace" role="menuitem">Everyday Grace</a>
+              <a href="products.html?col=minimal-festive-edit" role="menuitem">Minimal Festive Edit</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Shop by Fabric Dropdown -->
+        <div class="nav-item nav-item--dropdown" data-nav-dropdown>
+          <button type="button" class="nav-trigger" aria-haspopup="true" aria-expanded="false">
+            Shop by Fabric
+            <svg class="nav-chevron" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+          </button>
+          <div class="nav-panel" role="menu" aria-label="Shop by Fabric">
+            <p class="nav-panel-eyebrow">By the Weave</p>
+            <div class="nav-panel-group">
+              <a href="products.html?fabric=cotton" role="menuitem">Cotton Sarees</a>
+              <a href="products.html?fabric=linen" role="menuitem">Linen Sarees</a>
+              <a href="products.html?fabric=mul-cotton" role="menuitem">Mul Cotton</a>
+              <a href="products.html?fabric=handloom-cotton" role="menuitem">Handloom Cotton</a>
+              <a href="products.html?fabric=organza" role="menuitem">Organza</a>
+              <a href="products.html?fabric=silk-blends" role="menuitem">Silk Blends</a>
+            </div>
+          </div>
+        </div>
+
+        <a href="#journal" data-nav-link="journal">Journal</a>
+        <a href="#about" data-nav-link="about">About Us</a>
+        <a href="contact.html" data-nav-link="contact.html">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+
+        <!-- Search trigger -->
+        <button type="button" class="btn-search" aria-label="Search" data-search-open>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m16 16 5 5"/></svg>
+        </button>
+
+        <!-- Wishlist -->
+        <a href="#wishlist" class="btn-wishlist" aria-label="Wishlist">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+        </a>
+
+        <!-- Account dropdown -->
+        <div class="nav-item nav-item--dropdown nav-item--account" data-nav-dropdown>
+          <button type="button" class="btn-account nav-trigger nav-trigger--icon" aria-label="Account" aria-haspopup="true" aria-expanded="false">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg>
+          </button>
+          <div class="nav-panel nav-panel--right nav-panel--account" role="menu" aria-label="Account menu">
+            <p class="nav-panel-eyebrow">Welcome</p>
+            <div class="nav-panel-group">
+              <a href="auth.html" role="menuitem">Sign In</a>
+              <a href="auth.html#signup" role="menuitem">Create Account</a>
+            </div>
+            <div class="nav-panel-divider"></div>
+            <div class="nav-panel-group">
+              <a href="#track-order" role="menuitem">Track Order</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Cart -->
+        <a href="cart.html" class="cart-count" aria-label="Shopping cart" data-nav-cart>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4ZM3 6h18M16 10a4 4 0 0 1-8 0"/></svg>
+          <span data-cart-badge>0</span>
+        </a>
+
+        <!-- Mobile menu toggle -->
+        <button type="button" class="btn-menu" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-nav">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h18M3 12h18M3 17h18"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Search Overlay -->
+  <div class="search-overlay" data-search-overlay aria-hidden="true">
+    <div class="search-overlay-backdrop" data-search-close></div>
+    <div class="search-overlay-panel" role="dialog" aria-modal="true" aria-label="Search the store">
+      <form class="search-overlay-form" action="products.html" method="get" role="search">
+        <svg class="search-overlay-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m16 16 5 5"/></svg>
+        <label for="site-search" class="sr-only">Search</label>
+        <input type="search" id="site-search" name="q" placeholder="Search sarees, weaves, stories…" autocomplete="off" data-search-input>
+        <button type="button" class="search-overlay-close" data-search-close aria-label="Close search">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg>
+        </button>
+      </form>
+      <div class="search-overlay-quick">
+        <span class="search-overlay-quick-label">Popular</span>
+        <a href="products.html?filter=new">New Arrivals</a>
+        <a href="products.html?fabric=cotton">Cotton</a>
+        <a href="products.html?fabric=linen">Linen</a>
+        <a href="products.html?col=quiet-celebrations">Quiet Celebrations</a>
+        <a href="products.html?col=handloom-edit">Handloom</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Mobile Nav Drawer (slides from right) -->
+  <div class="mobile-nav" id="mobile-nav" aria-hidden="true">
+    <div class="mobile-nav-overlay"></div>
+    <div class="mobile-nav-panel" role="dialog" aria-label="Navigation menu">
+
+      <!-- Drawer header: brand + close -->
+      <div class="mobile-nav-header">
+        <a href="index.html" class="mobile-nav-brand" aria-label="The Bhoomi Edit home">
+          <img src="static/images/LOGO.png" alt="The Bhoomi Edit" class="mobile-nav-logo">
+        </a>
+        <button type="button" class="mobile-nav-close-btn" aria-label="Close menu">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg>
+        </button>
+      </div>
+
+      <!-- Primary navigation -->
+      <nav class="mobile-nav-links" aria-label="Mobile navigation">
+        <a href="index.html" class="mobile-nav-link">Home</a>
+
+        <div class="mobile-nav-group" data-mobile-accordion>
+          <button type="button" class="mobile-nav-link mobile-nav-toggle" aria-expanded="false">
+            <span>Shop Sarees</span>
+            <svg class="mobile-nav-plus" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
+          </button>
+          <div class="mobile-nav-sub" hidden>
+            <a href="products.html">All Sarees</a>
+            <a href="products.html?cat=everyday-wear">Everyday Wear</a>
+            <a href="products.html?cat=minimal-festive">Minimal Festive</a>
+            <a href="products.html?cat=office-elegance">Office Elegance</a>
+            <a href="products.html?cat=soft-pastels">Soft Pastels</a>
+            <a href="products.html?cat=handloom-edit">Handloom Edit</a>
+            <a href="products.html?cat=printed-sarees">Printed Sarees</a>
+            <a href="products.html?cat=solid-shades">Solid Shades</a>
+            <a href="products.html?filter=new">New Arrivals</a>
+            <a href="products.html?filter=best-sellers">Best Sellers</a>
+          </div>
+        </div>
+
+        <div class="mobile-nav-group" data-mobile-accordion>
+          <button type="button" class="mobile-nav-link mobile-nav-toggle" aria-expanded="false">
+            <span>Collections</span>
+            <svg class="mobile-nav-plus" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
+          </button>
+          <div class="mobile-nav-sub" hidden>
+            <a href="products.html?col=summer-cotton-edit">Summer Cotton Edit</a>
+            <a href="products.html?col=earthy-tones">Earthy Tones</a>
+            <a href="products.html?col=quiet-celebrations">Quiet Celebrations</a>
+            <a href="products.html?col=soft-pastels">Soft Pastels</a>
+            <a href="products.html?col=timeless-handloom">Timeless Handloom</a>
+            <a href="products.html?col=everyday-grace">Everyday Grace</a>
+            <a href="products.html?col=minimal-festive-edit">Minimal Festive Edit</a>
+          </div>
+        </div>
+
+        <div class="mobile-nav-group" data-mobile-accordion>
+          <button type="button" class="mobile-nav-link mobile-nav-toggle" aria-expanded="false">
+            <span>Shop by Fabric</span>
+            <svg class="mobile-nav-plus" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
+          </button>
+          <div class="mobile-nav-sub" hidden>
+            <a href="products.html?fabric=cotton">Cotton Sarees</a>
+            <a href="products.html?fabric=linen">Linen Sarees</a>
+            <a href="products.html?fabric=mul-cotton">Mul Cotton</a>
+            <a href="products.html?fabric=handloom-cotton">Handloom Cotton</a>
+            <a href="products.html?fabric=organza">Organza</a>
+            <a href="products.html?fabric=silk-blends">Silk Blends</a>
+          </div>
+        </div>
+
+        <a href="#journal" class="mobile-nav-link">Journal</a>
+        <a href="#about" class="mobile-nav-link">About Us</a>
+        <a href="contact.html" class="mobile-nav-link">Contact</a>
+      </nav>
+
+      <!-- Utility links: account / wishlist -->
+      <div class="mobile-nav-utility">
+        <a href="#wishlist" class="mobile-nav-utility-link">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+          Wishlist
+        </a>
+        <a href="auth.html" class="mobile-nav-utility-link">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg>
+          My Account
+        </a>
+        <a href="#track-order" class="mobile-nav-utility-link">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h13v10H3zM16 10h4l1 2v5h-5z"/><circle cx="6" cy="18" r="2"/><circle cx="18" cy="18" r="2"/></svg>
+          Track Order
+        </a>
+      </div>
+
+    </div>
+  </div>
+  </div>
+
+  <main>
+
+    <!-- 1. Hero -->
+    <section class="contact-hero" aria-label="Contact hero">
+      <div class="contact-hero-image" aria-hidden="true">
+        <img src="static/images/349eb3_4a8a8b5da85d45b58075faca240090bf~mv2.jpg"
+             alt=""
+             width="1200" height="700"
+             fetchpriority="high">
+      </div>
+      <div class="contact-hero-overlay" aria-hidden="true"></div>
+      <div class="contact-hero-content">
+        <p class="contact-hero-label reveal">Get in touch</p>
+        <h1 class="contact-hero-title reveal">We'd Love to Hear From You</h1>
+        <p class="contact-hero-copy reveal">Whether you're looking for the perfect saree, need styling guidance, or simply want to say hello — we're here to help.</p>
+      </div>
+    </section>
+
+    <!-- 2. Contact Info Cards -->
+    <section class="contact-info-section" aria-labelledby="contact-info-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="label-text">How to reach us</p>
+          <h2 id="contact-info-heading">We're Always Around</h2>
+        </div>
+        <div class="contact-cards reveal-stagger">
+
+          <div class="contact-card reveal" style="--stagger:0">
+            <span class="contact-card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+            </span>
+            <h3 class="contact-card-title">Email Us</h3>
+            <p class="contact-card-sub">We reply within one working day</p>
+            <a href="mailto:hello@thebhoomiedit.com" class="contact-card-value">hello@thebhoomiedit.com</a>
+          </div>
+
+          <div class="contact-card reveal" style="--stagger:1">
+            <span class="contact-card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.61 3.44 2 2 0 0 1 3.59 1.25h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L7.91 8.91a16 16 0 0 0 6 6l1.02-.93a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 21.73 16.92z"/></svg>
+            </span>
+            <h3 class="contact-card-title">Call Us</h3>
+            <p class="contact-card-sub">Mon – Sat, 10 am – 7 pm</p>
+            <a href="tel:+919876543210" class="contact-card-value">+91 98765 43210</a>
+          </div>
+
+          <div class="contact-card contact-card--whatsapp reveal" style="--stagger:2">
+            <span class="contact-card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51a8.6 8.6 0 0 0-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413z"/></svg>
+            </span>
+            <h3 class="contact-card-title">WhatsApp</h3>
+            <p class="contact-card-sub">Quick answers, warm help</p>
+            <a href="https://wa.me/919876543210" class="contact-card-value contact-card-cta" target="_blank" rel="noopener">Chat With Us</a>
+          </div>
+
+          <div class="contact-card reveal" style="--stagger:3">
+            <span class="contact-card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            </span>
+            <h3 class="contact-card-title">Visit Us</h3>
+            <p class="contact-card-sub">Our studio & showroom</p>
+            <address class="contact-card-value contact-card-address">
+              123, Textile Lane, Weavers Quarter<br>
+              Chennai, Tamil Nadu 600001<br>
+              India
+            </address>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Contact Form + Editorial -->
+    <section class="contact-form-section" aria-labelledby="contact-form-heading">
+      <div class="container">
+        <div class="contact-form-grid">
+
+          <!-- Left: Form -->
+          <div class="contact-form-col">
+            <header class="contact-form-header">
+              <p class="label-text">Send a message</p>
+              <h2 id="contact-form-heading" class="contact-form-title">Tell Us How We Can Help</h2>
+            </header>
+
+            <form id="contact-form"
+                  class="contact-form"
+                  method="post"
+                  action="/contact/"
+                  novalidate
+                  data-contact-form>
+
+              <input type="hidden" name="csrfmiddlewaretoken" value="" data-csrf>
+
+              <div class="cf-grid">
+                <div class="cf-field" data-field>
+                  <input type="text"
+                         id="full-name"
+                         name="full_name"
+                         autocomplete="name"
+                         placeholder=" "
+                         required
+                         data-validate="name">
+                  <label for="full-name">Full Name</label>
+                  <p class="cf-error" data-error-for="full-name"></p>
+                </div>
+
+                <div class="cf-field" data-field>
+                  <input type="email"
+                         id="email"
+                         name="email"
+                         autocomplete="email"
+                         inputmode="email"
+                         placeholder=" "
+                         required
+                         data-validate="email">
+                  <label for="email">Email Address</label>
+                  <p class="cf-error" data-error-for="email"></p>
+                </div>
+
+                <div class="cf-field" data-field>
+                  <input type="tel"
+                         id="phone"
+                         name="phone"
+                         autocomplete="tel"
+                         inputmode="tel"
+                         placeholder=" "
+                         maxlength="14"
+                         data-validate="phone">
+                  <label for="phone">Phone Number <span class="cf-optional">(optional)</span></label>
+                  <p class="cf-error" data-error-for="phone"></p>
+                </div>
+
+                <div class="cf-field" data-field>
+                  <select id="inquiry-type"
+                          name="inquiry_type"
+                          required
+                          data-validate="select">
+                    <option value="" selected disabled></option>
+                    <option value="product">Product Inquiry</option>
+                    <option value="order">Order Support</option>
+                    <option value="styling">Styling Help</option>
+                    <option value="wholesale">Wholesale</option>
+                    <option value="other">Other</option>
+                  </select>
+                  <label for="inquiry-type">Reason for Inquiry</label>
+                  <p class="cf-error" data-error-for="inquiry-type"></p>
+                </div>
+
+                <div class="cf-field cf-field--full" data-field>
+                  <input type="text"
+                         id="subject"
+                         name="subject"
+                         placeholder=" "
+                         required
+                         data-validate="name">
+                  <label for="subject">Subject</label>
+                  <p class="cf-error" data-error-for="subject"></p>
+                </div>
+
+                <div class="cf-field cf-field--full" data-field>
+                  <textarea id="message"
+                            name="message"
+                            rows="5"
+                            placeholder=" "
+                            required
+                            maxlength="1000"
+                            data-validate="message"></textarea>
+                  <label for="message">Your Message</label>
+                  <p class="cf-error" data-error-for="message"></p>
+                  <p class="cf-counter"><span data-msg-count>0</span> / 1000</p>
+                </div>
+              </div>
+
+              <button type="submit" class="btn-primary cf-submit" data-submit>
+                <span>Send Message</span>
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+              </button>
+
+              <p class="cf-success" data-success hidden role="status">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+                Thank you — we'll be in touch very soon.
+              </p>
+
+            </form>
+          </div>
+
+          <!-- Right: Editorial support block -->
+          <aside class="contact-editorial" aria-label="Support information">
+            <div class="contact-editorial-inner">
+              <p class="label-text">You're in good hands</p>
+              <h3 class="contact-editorial-title">Every question deserves a thoughtful answer.</h3>
+              <p class="contact-editorial-copy">
+                We understand that choosing a saree is personal. Whether it's for a wedding, a quiet morning at home, or a gift for someone you love — we take the time to understand what you're looking for.
+              </p>
+
+              <ul class="contact-editorial-list">
+                <li>
+                  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+                  Replies within one working day
+                </li>
+                <li>
+                  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+                  Personal styling guidance available
+                </li>
+                <li>
+                  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+                  WhatsApp support for quick queries
+                </li>
+                <li>
+                  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+                  Easy returns &amp; exchanges
+                </li>
+              </ul>
+
+              <div class="contact-editorial-hours">
+                <p class="label-text">Working hours</p>
+                <p>Monday – Saturday</p>
+                <p>10:00 am – 7:00 pm IST</p>
+              </div>
+            </div>
+          </aside>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. WhatsApp Priority -->
+    <section class="contact-wa" aria-label="WhatsApp contact">
+      <div class="container">
+        <div class="contact-wa-inner reveal">
+          <span class="contact-wa-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51a8.6 8.6 0 0 0-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413z"/></svg>
+          </span>
+          <div class="contact-wa-text">
+            <h2 class="contact-wa-title">Need help choosing a saree?</h2>
+            <p class="contact-wa-copy">We'd be happy to help you find something that feels just right. Our team is on WhatsApp — friendly, knowledgeable, and genuinely here for you.</p>
+          </div>
+          <a href="https://wa.me/919876543210"
+             class="contact-wa-btn btn-primary"
+             target="_blank"
+             rel="noopener"
+             aria-label="Chat with us on WhatsApp">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51a8.6 8.6 0 0 0-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413z"/></svg>
+            <span>Chat on WhatsApp</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Map -->
+    <section class="contact-map-section" aria-labelledby="map-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="label-text">Find us</p>
+          <h2 id="map-heading">Visit Us</h2>
+          <p>Come see the sarees in person — our studio is open six days a week.</p>
+        </div>
+      </div>
+      <div class="contact-map-wrap reveal">
+        <iframe
+          class="contact-map-iframe"
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d248849.44756085!2d80.06892745898437!3d13.047523706289064!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a5265ea4f7d3361%3A0x6e61a70b6863d433!2sChennai%2C%20Tamil%20Nadu!5e0!3m2!1sen!2sin!4v1700000000000!5m2!1sen!2sin"
+          width="100%"
+          height="480"
+          style="border:0;"
+          allowfullscreen=""
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+          title="The Bhoomi Edit studio location on Google Maps"
+          aria-label="Map showing The Bhoomi Edit studio location in Chennai, Tamil Nadu">
+        </iframe>
+        <div class="contact-map-address container">
+          <p class="label-text">Our address</p>
+          <address>
+            123, Textile Lane, Weavers Quarter<br>
+            Chennai, Tamil Nadu 600001, India
+          </address>
+          <p class="contact-map-hours">Open Mon – Sat, 10 am – 7 pm</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. FAQ Accordion -->
+    <section class="contact-faq" aria-labelledby="faq-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="label-text">Quick answers</p>
+          <h2 id="faq-heading">Frequently Asked Questions</h2>
+        </div>
+
+        <div class="faq-list reveal" role="list">
+
+          <div class="faq-item" role="listitem" data-faq>
+            <button type="button" class="faq-trigger" aria-expanded="false">
+              <span>How long does shipping take?</span>
+              <svg class="faq-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+            </button>
+            <div class="faq-panel" hidden>
+              <p>We dispatch within 2 working days. Standard delivery takes 5–7 business days across India. Express delivery (2–3 days) is also available at checkout.</p>
+            </div>
+          </div>
+
+          <div class="faq-item" role="listitem" data-faq>
+            <button type="button" class="faq-trigger" aria-expanded="false">
+              <span>Can I get personalised saree recommendations?</span>
+              <svg class="faq-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+            </button>
+            <div class="faq-panel" hidden>
+              <p>Absolutely. Write to us at hello@thebhoomiedit.com or chat on WhatsApp and tell us the occasion, your preferred fabric, and colour palette. We'll suggest sarees that feel right for you.</p>
+            </div>
+          </div>
+
+          <div class="faq-item" role="listitem" data-faq>
+            <button type="button" class="faq-trigger" aria-expanded="false">
+              <span>Do you offer WhatsApp assistance?</span>
+              <svg class="faq-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+            </button>
+            <div class="faq-panel" hidden>
+              <p>Yes — WhatsApp is our preferred channel for quick questions. Reach us at +91 98765 43210 and a member of our team will respond within a few hours on working days.</p>
+            </div>
+          </div>
+
+          <div class="faq-item" role="listitem" data-faq>
+            <button type="button" class="faq-trigger" aria-expanded="false">
+              <span>Can I exchange or return a saree?</span>
+              <svg class="faq-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+            </button>
+            <div class="faq-panel" hidden>
+              <p>We accept returns and exchanges within 7 days of delivery, provided the saree is unworn and in its original packaging. Please contact us before initiating a return so we can guide you through the process.</p>
+            </div>
+          </div>
+
+          <div class="faq-item" role="listitem" data-faq>
+            <button type="button" class="faq-trigger" aria-expanded="false">
+              <span>Do you offer wholesale or bulk orders?</span>
+              <svg class="faq-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+            </button>
+            <div class="faq-panel" hidden>
+              <p>Yes, we work with boutiques, stylists, and gift curators. Email us at hello@thebhoomiedit.com with details of your requirement and we'll put together a custom proposal for you.</p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. Newsletter -->
+    <section class="contact-newsletter" aria-label="Newsletter signup">
+      <div class="container">
+        <div class="contact-newsletter-inner reveal">
+          <div class="contact-newsletter-text">
+            <p class="label-text">Stay in touch</p>
+            <h2 class="contact-newsletter-title">A quiet note from us, once in a while.</h2>
+            <p class="contact-newsletter-copy">New arrivals, weaver stories, and the occasional reflection on textile traditions.</p>
+          </div>
+          <form class="newsletter-form" aria-label="Newsletter signup" data-newsletter>
+            <label for="contact-nl-email" class="sr-only">Email address</label>
+            <input type="email" id="contact-nl-email" name="email" placeholder="Your email address" required autocomplete="email">
+            <button type="submit">Subscribe</button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Toast -->
+  <div class="cart-toast" data-toast role="status" aria-live="polite"></div>
+
+  <!-- Shared footer -->
+  <div id="footer-placeholder">
+  <!-- Vasthram — Shared Footer Component
+       Injected by static/js/components.js into <div id="footer-placeholder"></div>
+       Clean 5-column layout. See "Footer" section in static/css/styles.css. -->
+
+  <footer class="site-footer" id="contact">
+    <div class="container">
+      <div class="footer-inner">
+
+        <!-- Column 1 — Brand (wider) -->
+        <div class="footer-brand">
+          <img src="static/images/LOGO.png" alt="The Bhoomi Edit" class="footer-logo">
+          <p class="footer-brand-copy">
+            Handloom sarees crafted with generations of expertise, from the looms of India to your doorstep.
+          </p>
+          <div class="footer-social">
+            <a href="#" aria-label="Instagram">
+              <svg viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+            </a>
+            <a href="#" aria-label="Facebook">
+              <svg viewBox="0 0 24 24"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+            </a>
+            <a href="#" aria-label="Pinterest">
+              <svg viewBox="0 0 24 24"><path d="M12 0a12 12 0 0 0-4.373 23.166c-.105-.943-.2-2.39.04-3.42.22-.93 1.4-5.93 1.4-5.93s-.357-.715-.357-1.772c0-1.661.962-2.901 2.16-2.901 1.019 0 1.51.764 1.51 1.68 0 1.024-.652 2.554-.988 3.973-.282 1.187.595 2.156 1.766 2.156 2.12 0 3.75-2.236 3.75-5.464 0-2.856-2.054-4.853-4.989-4.853-3.398 0-5.39 2.549-5.39 5.184 0 1.026.394 2.128.888 2.726a.36.36 0 0 1 .083.343c-.091.379-.293 1.187-.333 1.353-.052.218-.172.265-.398.16-1.485-.692-2.413-2.865-2.413-4.612 0-3.754 2.728-7.205 7.866-7.205 4.126 0 7.336 2.94 7.336 6.871 0 4.103-2.586 7.405-6.179 7.405-1.207 0-2.342-.626-2.731-1.366l-.742 2.834c-.269 1.034-.995 2.33-1.482 3.118A12 12 0 1 0 12 0z"/></svg>
+            </a>
+            <a href="#" aria-label="WhatsApp">
+              <svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Column 2 — Shop -->
+        <div class="footer-col">
+          <h4>Shop</h4>
+          <a href="products.html?filter=new">New Arrivals</a>
+          <a href="products.html">Sarees</a>
+          <a href="index.html#collections">Collections</a>
+        </div>
+
+        <!-- Column 3 — Customer Care -->
+        <div class="footer-col">
+          <h4>Customer Care</h4>
+          <a href="#shipping">Shipping</a>
+          <a href="#returns">Returns</a>
+          <a href="#faq">FAQs</a>
+          <a href="mailto:hello@thebhoomiedit.com">Contact</a>
+        </div>
+
+        <!-- Column 4 — About -->
+        <div class="footer-col">
+          <h4>About</h4>
+          <a href="#our-story">Our Story</a>
+          <a href="#journal">Journal</a>
+          <a href="#craftsmanship">Craftsmanship</a>
+        </div>
+
+        <!-- Column 5 — Policies -->
+        <div class="footer-col">
+          <h4>Policies</h4>
+          <a href="#privacy">Privacy Policy</a>
+          <a href="#terms">Terms</a>
+          <a href="#refunds">Refund Policy</a>
+        </div>
+
+      </div>
+
+      <!-- Newsletter Strip -->
+      <div class="footer-newsletter">
+        <p class="footer-newsletter-copy">A quiet note from us, once in a while.</p>
+        <form class="newsletter-form" aria-label="Newsletter signup">
+          <label for="footer-email" class="sr-only">Email address</label>
+          <input type="email" id="footer-email" placeholder="Your email address" required autocomplete="email">
+          <button type="submit">Subscribe</button>
+        </form>
+      </div>
+
+    </div>
+
+    <!-- Copyright Row -->
+    <div class="footer-bottom">
+      <div class="container">
+        &copy; 2026 The Bhoomi Edit. All rights reserved. Made with love for handloom.
+      </div>
+    </div>
+  </footer>
+  </div>
+
+  <script src="static/js/components.js"></script>
+  <script src="static/js/contact.js"></script>
+</body>
+</html>

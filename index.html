@@ -1,0 +1,851 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Bhoomi Edit — Handloom Sarees</title>
+  <meta name="description" content="Discover handloom sarees crafted with generations of expertise. Handblock prints, pure silks, and artisan weaves brought from the looms of India to your doorstep.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="static/css/styles.css">
+</head>
+<body>
+
+  <!-- Shared navigation (injected by static/js/components.js) -->
+  <div id="navbar-placeholder">
+  <!-- Vasthram — Shared Navigation Component
+       Injected by static/js/components.js into <div id="navbar-placeholder"></div>
+       Restructured information architecture: Home, Shop Sarees ▼, Collections ▼,
+       Shop by Fabric ▼, Journal, About Us, Contact. Right: Search, Wishlist, Account ▼, Cart. -->
+
+  <!-- Announcement Bar -->
+  <div class="announcement-bar">
+    Free shipping on orders above &#8377;2,500 &nbsp;·&nbsp; <a href="products.html">Shop our new arrivals</a>
+  </div>
+
+  <!-- Site Header -->
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="index.html" class="header-logo" aria-label="The Bhoomi Edit home">
+        <img src="static/images/LOGO.png" alt="The Bhoomi Edit" class="header-logo-img" width="200" height="60">
+      </a>
+
+      <nav class="header-nav" aria-label="Main navigation">
+
+        <a href="index.html" data-nav-link="index.html">Home</a>
+
+        <!-- Shop Sarees Dropdown -->
+        <div class="nav-item nav-item--dropdown" data-nav-dropdown>
+          <button type="button" class="nav-trigger" aria-haspopup="true" aria-expanded="false">
+            Shop Sarees
+            <svg class="nav-chevron" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+          </button>
+          <div class="nav-panel" role="menu" aria-label="Shop Sarees">
+            <a href="products.html" role="menuitem" class="nav-panel-feature">All Sarees</a>
+            <div class="nav-panel-divider"></div>
+            <div class="nav-panel-group">
+              <a href="products.html?cat=everyday-wear" role="menuitem">Everyday Wear</a>
+              <a href="products.html?cat=minimal-festive" role="menuitem">Minimal Festive</a>
+              <a href="products.html?cat=office-elegance" role="menuitem">Office Elegance</a>
+              <a href="products.html?cat=soft-pastels" role="menuitem">Soft Pastels</a>
+              <a href="products.html?cat=handloom-edit" role="menuitem">Handloom Edit</a>
+              <a href="products.html?cat=printed-sarees" role="menuitem">Printed Sarees</a>
+              <a href="products.html?cat=solid-shades" role="menuitem">Solid Shades</a>
+            </div>
+            <div class="nav-panel-divider"></div>
+            <div class="nav-panel-group">
+              <a href="products.html?filter=new" role="menuitem">New Arrivals</a>
+              <a href="products.html?filter=best-sellers" role="menuitem">Best Sellers</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Collections Dropdown -->
+        <div class="nav-item nav-item--dropdown" data-nav-dropdown>
+          <button type="button" class="nav-trigger" aria-haspopup="true" aria-expanded="false">
+            Collections
+            <svg class="nav-chevron" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+          </button>
+          <div class="nav-panel" role="menu" aria-label="Collections">
+            <p class="nav-panel-eyebrow">Editorial Edits</p>
+            <div class="nav-panel-group">
+              <a href="products.html?col=summer-cotton-edit" role="menuitem">Summer Cotton Edit</a>
+              <a href="products.html?col=earthy-tones" role="menuitem">Earthy Tones</a>
+              <a href="products.html?col=quiet-celebrations" role="menuitem">Quiet Celebrations</a>
+              <a href="products.html?col=soft-pastels" role="menuitem">Soft Pastels</a>
+              <a href="products.html?col=timeless-handloom" role="menuitem">Timeless Handloom</a>
+              <a href="products.html?col=everyday-grace" role="menuitem">Everyday Grace</a>
+              <a href="products.html?col=minimal-festive-edit" role="menuitem">Minimal Festive Edit</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Shop by Fabric Dropdown -->
+        <div class="nav-item nav-item--dropdown" data-nav-dropdown>
+          <button type="button" class="nav-trigger" aria-haspopup="true" aria-expanded="false">
+            Shop by Fabric
+            <svg class="nav-chevron" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+          </button>
+          <div class="nav-panel" role="menu" aria-label="Shop by Fabric">
+            <p class="nav-panel-eyebrow">By the Weave</p>
+            <div class="nav-panel-group">
+              <a href="products.html?fabric=cotton" role="menuitem">Cotton Sarees</a>
+              <a href="products.html?fabric=linen" role="menuitem">Linen Sarees</a>
+              <a href="products.html?fabric=mul-cotton" role="menuitem">Mul Cotton</a>
+              <a href="products.html?fabric=handloom-cotton" role="menuitem">Handloom Cotton</a>
+              <a href="products.html?fabric=organza" role="menuitem">Organza</a>
+              <a href="products.html?fabric=silk-blends" role="menuitem">Silk Blends</a>
+            </div>
+          </div>
+        </div>
+
+        <a href="#journal" data-nav-link="journal">Journal</a>
+        <a href="#about" data-nav-link="about">About Us</a>
+        <a href="contact.html" data-nav-link="contact.html">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+
+        <!-- Search trigger -->
+        <button type="button" class="btn-search" aria-label="Search" data-search-open>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m16 16 5 5"/></svg>
+        </button>
+
+        <!-- Wishlist -->
+        <a href="#wishlist" class="btn-wishlist" aria-label="Wishlist">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+        </a>
+
+        <!-- Account dropdown -->
+        <div class="nav-item nav-item--dropdown nav-item--account" data-nav-dropdown>
+          <button type="button" class="btn-account nav-trigger nav-trigger--icon" aria-label="Account" aria-haspopup="true" aria-expanded="false">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg>
+          </button>
+          <div class="nav-panel nav-panel--right nav-panel--account" role="menu" aria-label="Account menu">
+            <p class="nav-panel-eyebrow">Welcome</p>
+            <div class="nav-panel-group">
+              <a href="auth.html" role="menuitem">Sign In</a>
+              <a href="auth.html#signup" role="menuitem">Create Account</a>
+            </div>
+            <div class="nav-panel-divider"></div>
+            <div class="nav-panel-group">
+              <a href="#track-order" role="menuitem">Track Order</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Cart -->
+        <a href="cart.html" class="cart-count" aria-label="Shopping cart" data-nav-cart>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4ZM3 6h18M16 10a4 4 0 0 1-8 0"/></svg>
+          <span data-cart-badge>0</span>
+        </a>
+
+        <!-- Mobile menu toggle -->
+        <button type="button" class="btn-menu" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-nav">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h18M3 12h18M3 17h18"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Search Overlay -->
+  <div class="search-overlay" data-search-overlay aria-hidden="true">
+    <div class="search-overlay-backdrop" data-search-close></div>
+    <div class="search-overlay-panel" role="dialog" aria-modal="true" aria-label="Search the store">
+      <form class="search-overlay-form" action="products.html" method="get" role="search">
+        <svg class="search-overlay-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m16 16 5 5"/></svg>
+        <label for="site-search" class="sr-only">Search</label>
+        <input type="search" id="site-search" name="q" placeholder="Search sarees, weaves, stories…" autocomplete="off" data-search-input>
+        <button type="button" class="search-overlay-close" data-search-close aria-label="Close search">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg>
+        </button>
+      </form>
+      <div class="search-overlay-quick">
+        <span class="search-overlay-quick-label">Popular</span>
+        <a href="products.html?filter=new">New Arrivals</a>
+        <a href="products.html?fabric=cotton">Cotton</a>
+        <a href="products.html?fabric=linen">Linen</a>
+        <a href="products.html?col=quiet-celebrations">Quiet Celebrations</a>
+        <a href="products.html?col=handloom-edit">Handloom</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Mobile Nav Drawer (slides from right) -->
+  <div class="mobile-nav" id="mobile-nav" aria-hidden="true">
+    <div class="mobile-nav-overlay"></div>
+    <div class="mobile-nav-panel" role="dialog" aria-label="Navigation menu">
+
+      <!-- Drawer header: brand + close -->
+      <div class="mobile-nav-header">
+        <a href="index.html" class="mobile-nav-brand" aria-label="The Bhoomi Edit home">
+          <img src="static/images/LOGO.png" alt="The Bhoomi Edit" class="mobile-nav-logo">
+        </a>
+        <button type="button" class="mobile-nav-close-btn" aria-label="Close menu">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg>
+        </button>
+      </div>
+
+      <!-- Primary navigation -->
+      <nav class="mobile-nav-links" aria-label="Mobile navigation">
+        <a href="index.html" class="mobile-nav-link">Home</a>
+
+        <div class="mobile-nav-group" data-mobile-accordion>
+          <button type="button" class="mobile-nav-link mobile-nav-toggle" aria-expanded="false">
+            <span>Shop Sarees</span>
+            <svg class="mobile-nav-plus" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
+          </button>
+          <div class="mobile-nav-sub" hidden>
+            <a href="products.html">All Sarees</a>
+            <a href="products.html?cat=everyday-wear">Everyday Wear</a>
+            <a href="products.html?cat=minimal-festive">Minimal Festive</a>
+            <a href="products.html?cat=office-elegance">Office Elegance</a>
+            <a href="products.html?cat=soft-pastels">Soft Pastels</a>
+            <a href="products.html?cat=handloom-edit">Handloom Edit</a>
+            <a href="products.html?cat=printed-sarees">Printed Sarees</a>
+            <a href="products.html?cat=solid-shades">Solid Shades</a>
+            <a href="products.html?filter=new">New Arrivals</a>
+            <a href="products.html?filter=best-sellers">Best Sellers</a>
+          </div>
+        </div>
+
+        <div class="mobile-nav-group" data-mobile-accordion>
+          <button type="button" class="mobile-nav-link mobile-nav-toggle" aria-expanded="false">
+            <span>Collections</span>
+            <svg class="mobile-nav-plus" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
+          </button>
+          <div class="mobile-nav-sub" hidden>
+            <a href="products.html?col=summer-cotton-edit">Summer Cotton Edit</a>
+            <a href="products.html?col=earthy-tones">Earthy Tones</a>
+            <a href="products.html?col=quiet-celebrations">Quiet Celebrations</a>
+            <a href="products.html?col=soft-pastels">Soft Pastels</a>
+            <a href="products.html?col=timeless-handloom">Timeless Handloom</a>
+            <a href="products.html?col=everyday-grace">Everyday Grace</a>
+            <a href="products.html?col=minimal-festive-edit">Minimal Festive Edit</a>
+          </div>
+        </div>
+
+        <div class="mobile-nav-group" data-mobile-accordion>
+          <button type="button" class="mobile-nav-link mobile-nav-toggle" aria-expanded="false">
+            <span>Shop by Fabric</span>
+            <svg class="mobile-nav-plus" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
+          </button>
+          <div class="mobile-nav-sub" hidden>
+            <a href="products.html?fabric=cotton">Cotton Sarees</a>
+            <a href="products.html?fabric=linen">Linen Sarees</a>
+            <a href="products.html?fabric=mul-cotton">Mul Cotton</a>
+            <a href="products.html?fabric=handloom-cotton">Handloom Cotton</a>
+            <a href="products.html?fabric=organza">Organza</a>
+            <a href="products.html?fabric=silk-blends">Silk Blends</a>
+          </div>
+        </div>
+
+        <a href="#journal" class="mobile-nav-link">Journal</a>
+        <a href="#about" class="mobile-nav-link">About Us</a>
+        <a href="contact.html" class="mobile-nav-link">Contact</a>
+      </nav>
+
+      <!-- Utility links: account / wishlist -->
+      <div class="mobile-nav-utility">
+        <a href="#wishlist" class="mobile-nav-utility-link">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+          Wishlist
+        </a>
+        <a href="auth.html" class="mobile-nav-utility-link">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg>
+          My Account
+        </a>
+        <a href="#track-order" class="mobile-nav-utility-link">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h13v10H3zM16 10h4l1 2v5h-5z"/><circle cx="6" cy="18" r="2"/><circle cx="18" cy="18" r="2"/></svg>
+          Track Order
+        </a>
+      </div>
+
+    </div>
+  </div>
+  </div>
+
+  <main>
+    <!-- 3. Hero Banner -->
+    <section class="hero" aria-label="Welcome">
+      <div class="hero-image">
+        <img src="static/images/349eb3_4a8a8b5da85d45b58075faca240090bf~mv2.jpg"
+             alt="Woman draped in a deep indigo Chanderi saree with silver motifs, warm fairy light glow in the background"
+             width="800" height="1200"
+             fetchpriority="high">
+      </div>
+      <div class="hero-content">
+        <p class="hero-label">Handwoven with love</p>
+        <h1 class="hero-title">Stories you can drape</h1>
+        <p class="hero-description">Handloom sarees crafted with generations of expertise, brought from the looms of India to your doorstep.</p>
+        <a href="#shop" class="btn-primary">
+          Explore Collection
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </a>
+      </div>
+    </section>
+
+    <!-- 4. Shop by Category -->
+    <section class="section-shop-category" id="shop" aria-label="Shop by category">
+      <div class="container">
+        <div class="section-header reveal">
+          <h2>Shop by Category</h2>
+          <p>Find your perfect saree, your way</p>
+        </div>
+
+        <div class="category-tabs reveal" role="tablist" aria-label="Category type">
+          <button class="category-tab active" role="tab" aria-selected="true" aria-controls="cat-fabric" data-cat="fabric">By Fabric</button>
+          <button class="category-tab" role="tab" aria-selected="false" aria-controls="cat-occasion" data-cat="occasion">By Occasion</button>
+          <button class="category-tab" role="tab" aria-selected="false" aria-controls="cat-style" data-cat="style">By Style</button>
+        </div>
+
+        <div class="category-grid-wrapper">
+          <div class="category-grid reveal-stagger" id="cat-fabric" role="tabpanel">
+            <a href="#" class="category-card reveal" style="--stagger:0">
+              <img src="static/images/349eb3_e3f4bc01ba27482eb8c15bc78c5c3fda~mv2.jpg" alt="Silk sarees collection" loading="lazy" width="400" height="533">
+              <div class="category-card-overlay"><span class="category-card-label">Silk</span></div>
+            </a>
+            <a href="#" class="category-card reveal" style="--stagger:1">
+              <img src="static/images/349eb3_ac26e866be3b4c0ca9e60033919aadd6~mv2.jpeg" alt="Cotton sarees collection" loading="lazy" width="400" height="533">
+              <div class="category-card-overlay"><span class="category-card-label">Cotton</span></div>
+            </a>
+            <a href="#" class="category-card reveal" style="--stagger:2">
+              <img src="static/images/349eb3_7cc66c54d78f4225a49b450829a5486c~mv2.jpg.jpeg" alt="Linen sarees collection" loading="lazy" width="400" height="533">
+              <div class="category-card-overlay"><span class="category-card-label">Linen</span></div>
+            </a>
+            <a href="#" class="category-card reveal" style="--stagger:3">
+              <img src="static/images/349eb3_04cab6b73fff46378161d011376814d5~mv2.jpg" alt="Handloom sarees collection" loading="lazy" width="400" height="533">
+              <div class="category-card-overlay"><span class="category-card-label">Handloom</span></div>
+            </a>
+          </div>
+
+          <div class="category-grid reveal-stagger" id="cat-occasion" role="tabpanel" hidden>
+            <a href="#" class="category-card reveal" style="--stagger:0">
+              <img src="static/images/349eb3_e3f4bc01ba27482eb8c15bc78c5c3fda~mv2.jpg" alt="Wedding sarees" loading="lazy" width="400" height="533">
+              <div class="category-card-overlay"><span class="category-card-label">Wedding</span></div>
+            </a>
+            <a href="#" class="category-card reveal" style="--stagger:1">
+              <img src="static/images/349eb3_ffc9f7f61e524c9b866440a1b60cc5c3~mv2.jpg" alt="Festive sarees" loading="lazy" width="400" height="533">
+              <div class="category-card-overlay"><span class="category-card-label">Festive</span></div>
+            </a>
+            <a href="#" class="category-card reveal" style="--stagger:2">
+              <img src="static/images/349eb3_ac26e866be3b4c0ca9e60033919aadd6~mv2.jpeg" alt="Casual sarees" loading="lazy" width="400" height="533">
+              <div class="category-card-overlay"><span class="category-card-label">Casual</span></div>
+            </a>
+            <a href="#" class="category-card reveal" style="--stagger:3">
+              <img src="static/images/349eb3_4dc16e35890d413789acab81cf711438~mv2.jpg" alt="Daily wear sarees" loading="lazy" width="400" height="533">
+              <div class="category-card-overlay"><span class="category-card-label">Daily Wear</span></div>
+            </a>
+          </div>
+
+          <div class="category-grid reveal-stagger" id="cat-style" role="tabpanel" hidden>
+            <a href="#" class="category-card reveal" style="--stagger:0">
+              <img src="static/images/349eb3_d86e58494806424aa4097b7405fbf56c~mv2.jpg" alt="Traditional sarees" loading="lazy" width="400" height="533">
+              <div class="category-card-overlay"><span class="category-card-label">Traditional</span></div>
+            </a>
+            <a href="#" class="category-card reveal" style="--stagger:1">
+              <img src="static/images/349eb3_7cc66c54d78f4225a49b450829a5486c~mv2.jpg.jpeg" alt="Contemporary sarees" loading="lazy" width="400" height="533">
+              <div class="category-card-overlay"><span class="category-card-label">Contemporary</span></div>
+            </a>
+            <a href="#" class="category-card reveal" style="--stagger:2">
+              <img src="static/images/349eb3_4bef0efe34a04b6282ee9937a59f320c~mv2.jpg" alt="Handblock print sarees" loading="lazy" width="400" height="533">
+              <div class="category-card-overlay"><span class="category-card-label">Handblock Print</span></div>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Featured Collection Banner -->
+    <section class="section-featured" aria-label="Featured collection">
+      <div class="featured-inner">
+        <div class="featured-image">
+          <img src="static/images/349eb3_ffc9f7f61e524c9b866440a1b60cc5c3~mv2.jpg"
+               alt="Rich terracotta saree with cream paisley block prints, displayed on natural jute"
+               loading="lazy" width="800" height="1000">
+        </div>
+        <div class="featured-content reveal">
+          <p class="label-text">Featured Collection</p>
+          <h2>The Terracotta Edit</h2>
+          <p>Rich earth tones meet centuries-old block printing traditions. Each piece tells the story of artisans who have perfected their craft over generations.</p>
+          <a href="#" class="btn-primary">
+            Shop the Collection
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. Fresh Fits (Tabbed Products) -->
+    <section class="section-fresh-fits" id="new" aria-label="Fresh fits">
+      <div class="container">
+        <div class="section-header reveal">
+          <h2>Fresh Fits</h2>
+          <p>Just arrived, already loved</p>
+        </div>
+
+        <div class="fits-tabs reveal" role="tablist" aria-label="Filter by style">
+          <button class="fits-tab active" role="tab" aria-selected="true" data-filter="all">All</button>
+          <button class="fits-tab" role="tab" aria-selected="false" data-filter="solid">Solid Shade</button>
+          <button class="fits-tab" role="tab" aria-selected="false" data-filter="prints">Prints</button>
+          <button class="fits-tab" role="tab" aria-selected="false" data-filter="pastels">Pastels</button>
+        </div>
+
+        <div class="product-grid reveal-stagger" id="fits-grid">
+
+          <article class="product-card reveal" data-category="prints" style="--stagger:0">
+            <div class="product-card-image">
+              <a class="product-card-cover" href="product-detail.html?id=royal-bagh-print" aria-label="View Royal Bagh Print"></a>
+              <img src="static/images/349eb3_4bef0efe34a04b6282ee9937a59f320c~mv2.jpg" alt="Red paisley handblock print saree with black borders" loading="lazy" width="400" height="533">
+              <span class="product-badge">New</span>
+              <button class="product-card-quick" type="button" data-card-add>Quick Add</button>
+            </div>
+            <div class="product-card-info">
+              <h3 class="product-card-name"><a href="product-detail.html?id=royal-bagh-print">Royal Bagh Print</a></h3>
+              <p class="product-card-price">&#8377;3,200</p>
+            </div>
+          </article>
+
+          <article class="product-card reveal" data-category="solid" style="--stagger:1">
+            <div class="product-card-image">
+              <a class="product-card-cover" href="product-detail.html?id=tussar-silk-weave" aria-label="View Tussar Silk Weave"></a>
+              <img src="static/images/349eb3_04cab6b73fff46378161d011376814d5~mv2.jpg" alt="Grey handloom saree with gold bird motifs and geometric border" loading="lazy" width="400" height="533">
+              <button class="product-card-quick" type="button" data-card-add>Quick Add</button>
+            </div>
+            <div class="product-card-info">
+              <h3 class="product-card-name"><a href="product-detail.html?id=tussar-silk-weave">Tussar Silk Weave</a></h3>
+              <p class="product-card-price">&#8377;4,500</p>
+            </div>
+          </article>
+
+          <article class="product-card reveal" data-category="prints" style="--stagger:2">
+            <div class="product-card-image">
+              <a class="product-card-cover" href="product-detail.html?id=floral-indigo" aria-label="View Floral Indigo"></a>
+              <img src="static/images/349eb3_ac26e866be3b4c0ca9e60033919aadd6~mv2.jpeg" alt="Deep blue cotton saree with pink floral block prints and colourful tassels" loading="lazy" width="400" height="533">
+              <span class="product-badge">New</span>
+              <button class="product-card-quick" type="button" data-card-add>Quick Add</button>
+            </div>
+            <div class="product-card-info">
+              <h3 class="product-card-name"><a href="product-detail.html?id=floral-indigo">Floral Indigo</a></h3>
+              <p class="product-card-price">&#8377;2,650</p>
+            </div>
+          </article>
+
+          <article class="product-card reveal" data-category="pastels" style="--stagger:3">
+            <div class="product-card-image">
+              <a class="product-card-cover" href="product-detail.html?id=block-print-heritage" aria-label="View Block Print Heritage"></a>
+              <img src="static/images/349eb3_4dc16e35890d413789acab81cf711438~mv2.jpg" alt="Cream handblock print saree with delicate red floral motifs" loading="lazy" width="400" height="533">
+              <button class="product-card-quick" type="button" data-card-add>Quick Add</button>
+            </div>
+            <div class="product-card-info">
+              <h3 class="product-card-name"><a href="product-detail.html?id=block-print-heritage">Block Print Heritage</a></h3>
+              <p class="product-card-price">&#8377;1,850</p>
+            </div>
+          </article>
+
+          <article class="product-card reveal" data-category="solid" style="--stagger:4">
+            <div class="product-card-image">
+              <a class="product-card-cover" href="product-detail.html?id=handloom-gold-leaf" aria-label="View Handloom Gold Leaf"></a>
+              <img src="static/images/349eb3_f1ba1f0924c147c6ace35017f0c700f3~mv2.jpg" alt="Taupe handloom saree with gold leaf motifs and dark border" loading="lazy" width="400" height="533">
+              <button class="product-card-quick" type="button" data-card-add>Quick Add</button>
+            </div>
+            <div class="product-card-info">
+              <h3 class="product-card-name"><a href="product-detail.html?id=handloom-gold-leaf">Handloom Gold Leaf</a></h3>
+              <p class="product-card-price">&#8377;3,600</p>
+            </div>
+          </article>
+
+          <article class="product-card reveal" data-category="prints" style="--stagger:5">
+            <div class="product-card-image">
+              <a class="product-card-cover" href="product-detail.html?id=terracotta-paisley" aria-label="View Terracotta Paisley"></a>
+              <img src="static/images/349eb3_ffc9f7f61e524c9b866440a1b60cc5c3~mv2.jpg" alt="Terracotta red saree with cream paisley block print" loading="lazy" width="400" height="533">
+              <button class="product-card-quick" type="button" data-card-add>Quick Add</button>
+            </div>
+            <div class="product-card-info">
+              <h3 class="product-card-name"><a href="product-detail.html?id=terracotta-paisley">Terracotta Paisley</a></h3>
+              <p class="product-card-price">&#8377;2,900</p>
+            </div>
+          </article>
+
+          <article class="product-card reveal" data-category="solid pastels" style="--stagger:6">
+            <div class="product-card-image">
+              <a class="product-card-cover" href="product-detail.html?id=forest-kanchipuram" aria-label="View Forest Kanchipuram"></a>
+              <img src="static/images/349eb3_7cc66c54d78f4225a49b450829a5486c~mv2.jpg.jpeg" alt="Sage green and teal Kanchipuram saree with herringbone border" loading="lazy" width="400" height="533">
+              <button class="product-card-quick" type="button" data-card-add>Quick Add</button>
+            </div>
+            <div class="product-card-info">
+              <h3 class="product-card-name"><a href="product-detail.html?id=forest-kanchipuram">Forest Kanchipuram</a></h3>
+              <p class="product-card-price">&#8377;5,200</p>
+            </div>
+          </article>
+
+          <article class="product-card reveal" data-category="prints" style="--stagger:7">
+            <div class="product-card-image">
+              <a class="product-card-cover" href="product-detail.html?id=tribal-heritage-weave" aria-label="View Tribal Heritage Weave"></a>
+              <img src="static/images/349eb3_ea33c096f42048858a2dd17be229bb0c~mv2.jpg" alt="Multi-pattern heritage saree with green, red, and cream geometric tribal motifs" loading="lazy" width="400" height="533">
+              <button class="product-card-quick" type="button" data-card-add>Quick Add</button>
+            </div>
+            <div class="product-card-info">
+              <h3 class="product-card-name"><a href="product-detail.html?id=tribal-heritage-weave">Tribal Heritage Weave</a></h3>
+              <p class="product-card-price">&#8377;3,100</p>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. Floral Symphony (Editorial) -->
+    <section class="section-floral" aria-label="Floral symphony collection">
+      <div class="floral-inner">
+        <div class="floral-content reveal">
+          <p class="label-text">Editorial</p>
+          <h2>Floral Symphony</h2>
+          <p>Where garden blooms meet the art of the loom. Our floral collection celebrates nature's palette through handblock prints, each petal pressed by hand.</p>
+          <a href="#" class="btn-primary">
+            View Collection
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </a>
+        </div>
+        <div class="floral-image">
+          <img src="static/images/349eb3_d7cb8481fef345d78b18836af715b0da~mv2.jpg"
+               alt="Deep indigo saree with delicate silver floral motifs, model standing by warm fairy lights"
+               loading="lazy" width="800" height="1200">
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. Curated Collections -->
+    <section class="section-curated" id="collections" aria-label="Curated collections">
+      <div class="container">
+        <div class="section-header reveal">
+          <h2>Curated Collections</h2>
+          <p>Thoughtfully grouped, endlessly inspiring</p>
+        </div>
+
+        <div class="curated-grid">
+          <a href="#" class="curated-card reveal">
+            <img src="static/images/349eb3_debc0999e4294dbe964bdb62c4a391ba~mv2.jpg.jpeg" alt="The Evening Edit collection" loading="lazy" width="600" height="800">
+            <div class="curated-card-content">
+              <h3>The Evening Edit</h3>
+              <span class="curated-card-count">12 pieces</span>
+            </div>
+          </a>
+          <a href="#" class="curated-card reveal">
+            <img src="static/images/349eb3_d86e58494806424aa4097b7405fbf56c~mv2.jpg" alt="Heritage Handblock collection" loading="lazy" width="400" height="400">
+            <div class="curated-card-content">
+              <h3>Heritage Handblock</h3>
+              <span class="curated-card-count">8 pieces</span>
+            </div>
+          </a>
+          <a href="#" class="curated-card reveal">
+            <img src="static/images/349eb3_ca9d5f25848849e2855baf99afac5353~mv2.jpg.jpeg" alt="Earthy Essentials collection" loading="lazy" width="400" height="400">
+            <div class="curated-card-content">
+              <h3>Earthy Essentials</h3>
+              <span class="curated-card-count">15 pieces</span>
+            </div>
+          </a>
+          <a href="#" class="curated-card reveal">
+            <img src="static/images/349eb3_e3f4bc01ba27482eb8c15bc78c5c3fda~mv2.jpg" alt="Occasion Silk collection" loading="lazy" width="400" height="400">
+            <div class="curated-card-content">
+              <h3>Occasion Silk</h3>
+              <span class="curated-card-count">10 pieces</span>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 9. Fabric Discovery -->
+    <section class="section-fabric" aria-label="Discover our fabrics">
+      <div class="container">
+        <div class="section-header reveal">
+          <h2>Discover Our Fabrics</h2>
+          <p>Each weave carries its own character</p>
+        </div>
+
+        <div class="fabric-grid">
+          <div class="fabric-card reveal">
+            <div class="fabric-card-image">
+              <img src="static/images/349eb3_e3f4bc01ba27482eb8c15bc78c5c3fda~mv2.jpg" alt="Close-up of silk saree weave showing intricate border detail" loading="lazy" width="400" height="400">
+            </div>
+            <h3>Silk</h3>
+            <p>Lustrous, regal, and timeless. Our silks are sourced from traditional weaving clusters known for their centuries-old techniques.</p>
+          </div>
+          <div class="fabric-card reveal">
+            <div class="fabric-card-image">
+              <img src="static/images/349eb3_ac26e866be3b4c0ca9e60033919aadd6~mv2.jpeg" alt="Cotton saree texture with handblock floral prints" loading="lazy" width="400" height="400">
+            </div>
+            <h3>Cotton</h3>
+            <p>Breathable and kind to the skin. Handblock printed or handwoven, our cottons are made for everyday grace.</p>
+          </div>
+          <div class="fabric-card reveal">
+            <div class="fabric-card-image">
+              <img src="static/images/349eb3_7cc66c54d78f4225a49b450829a5486c~mv2.jpg.jpeg" alt="Linen saree showing clean drape and herringbone border" loading="lazy" width="400" height="400">
+            </div>
+            <h3>Linen</h3>
+            <p>Relaxed elegance with a natural texture. Linen drapes beautifully and gets softer with every wash.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 10. Brand Story -->
+    <section class="section-story" id="story" aria-label="Our story">
+      <div class="container">
+        <div class="story-inner">
+          <div class="story-image reveal">
+            <img src="static/images/349eb3_e07dda44de8b464a8bed9789ce6f9751~mv2.jpg.jpeg"
+                 alt="Woman elegantly draped in a handloom saree, golden afternoon light"
+                 loading="lazy" width="600" height="800">
+          </div>
+          <div class="story-content reveal">
+            <p class="label-text">Our Story</p>
+            <h2>From loom to you, with love</h2>
+            <p>Born from a deep love for handloom textiles and the artisans who create them. We bridge the gap between traditional weavers and modern women who appreciate the beauty of handcrafted fabric.</p>
+            <p>Every saree in our collection is chosen for its craft, its character, and the hands that made it. No mass production, no shortcuts: just honest cloth made with skill and care.</p>
+            <div class="story-values">
+              <span class="story-value">Handcrafted</span>
+              <span class="story-value">Artisan-made</span>
+              <span class="story-value">Sustainably sourced</span>
+            </div>
+            <a href="#" class="btn-secondary">Learn More</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 11. Best Sellers -->
+    <section class="section-bestsellers" aria-label="Best sellers">
+      <div class="container">
+        <div class="section-header reveal">
+          <h2>Best Sellers</h2>
+          <p>Loved by our community, perfected by our artisans</p>
+        </div>
+
+        <div class="product-grid reveal-stagger">
+          <article class="product-card reveal" style="--stagger:0">
+            <div class="product-card-image">
+              <a class="product-card-cover" href="product-detail.html?id=chanderi-silk-zari" aria-label="View Chanderi Silk Zari"></a>
+              <img src="static/images/349eb3_e3f4bc01ba27482eb8c15bc78c5c3fda~mv2.jpg" alt="Red and black silk saree with gold zari border and intricate paisley" loading="lazy" width="400" height="533">
+              <span class="product-badge">Bestseller</span>
+              <button class="product-card-quick" type="button" data-card-add>Quick Add</button>
+            </div>
+            <div class="product-card-info">
+              <h3 class="product-card-name"><a href="product-detail.html?id=chanderi-silk-zari">Chanderi Silk Zari</a></h3>
+              <p class="product-card-price">&#8377;4,800</p>
+            </div>
+          </article>
+
+          <article class="product-card reveal" style="--stagger:1">
+            <div class="product-card-image">
+              <a class="product-card-cover" href="product-detail.html?id=ajrakh-terracotta" aria-label="View Ajrakh Terracotta"></a>
+              <img src="static/images/349eb3_ffc9f7f61e524c9b866440a1b60cc5c3~mv2.jpg" alt="Full terracotta paisley block print saree" loading="lazy" width="400" height="533">
+              <span class="product-badge">Bestseller</span>
+              <button class="product-card-quick" type="button" data-card-add>Quick Add</button>
+            </div>
+            <div class="product-card-info">
+              <h3 class="product-card-name"><a href="product-detail.html?id=ajrakh-terracotta">Ajrakh Terracotta</a></h3>
+              <p class="product-card-price">&#8377;2,900</p>
+            </div>
+          </article>
+
+          <article class="product-card reveal" style="--stagger:2">
+            <div class="product-card-image">
+              <a class="product-card-cover" href="product-detail.html?id=indigo-dream-chanderi" aria-label="View Indigo Dream Chanderi"></a>
+              <img src="static/images/349eb3_4a8a8b5da85d45b58075faca240090bf~mv2.jpg" alt="Indigo Chanderi saree with silver motifs, styled with fairy lights" loading="lazy" width="400" height="533">
+              <span class="product-badge">Bestseller</span>
+              <button class="product-card-quick" type="button" data-card-add>Quick Add</button>
+            </div>
+            <div class="product-card-info">
+              <h3 class="product-card-name"><a href="product-detail.html?id=indigo-dream-chanderi">Indigo Dream Chanderi</a></h3>
+              <p class="product-card-price">&#8377;3,400</p>
+            </div>
+          </article>
+
+          <article class="product-card reveal" style="--stagger:3">
+            <div class="product-card-image">
+              <a class="product-card-cover" href="product-detail.html?id=tussar-gold-weave" aria-label="View Tussar Gold Weave"></a>
+              <img src="static/images/349eb3_04cab6b73fff46378161d011376814d5~mv2.jpg" alt="Grey handloom tussar with gold geometric borders" loading="lazy" width="400" height="533">
+              <button class="product-card-quick" type="button" data-card-add>Quick Add</button>
+            </div>
+            <div class="product-card-info">
+              <h3 class="product-card-name"><a href="product-detail.html?id=tussar-gold-weave">Tussar Gold Weave</a></h3>
+              <p class="product-card-price">&#8377;4,200</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 12. Customer Love -->
+    <section class="section-testimonials" aria-label="Customer testimonials">
+      <div class="container">
+        <div class="section-header reveal">
+          <h2>Customer Love</h2>
+        </div>
+
+        <div class="testimonials-grid">
+          <div class="testimonial-card reveal">
+            <div class="testimonial-stars" aria-label="5 out of 5 stars">
+              <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            </div>
+            <blockquote class="testimonial-quote">"The quality of the weave is extraordinary. You can feel the difference between a handloom saree and a machine-made one the moment you touch it."</blockquote>
+            <cite class="testimonial-author">Priya S., Bangalore</cite>
+          </div>
+
+          <div class="testimonial-card reveal">
+            <div class="testimonial-stars" aria-label="5 out of 5 stars">
+              <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            </div>
+            <blockquote class="testimonial-quote">"I ordered the Indigo Chanderi for my sister's wedding and it was absolutely perfect. The drape, the colour, the little details in the border."</blockquote>
+            <cite class="testimonial-author">Meera K., Chennai</cite>
+          </div>
+
+          <div class="testimonial-card reveal">
+            <div class="testimonial-stars" aria-label="5 out of 5 stars">
+              <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            </div>
+            <blockquote class="testimonial-quote">"What I love most is the curation. Every piece feels chosen, not just stocked. It is like having a trusted friend who picks sarees for you."</blockquote>
+            <cite class="testimonial-author">Ananya R., Mumbai</cite>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 13. Instagram Gallery -->
+    <section class="section-instagram" aria-label="Instagram gallery">
+      <div class="container">
+        <div class="instagram-header reveal">
+          <h2>Follow Our Journey</h2>
+          <a href="#" target="_blank" rel="noopener">@thebhoomiedit</a>
+        </div>
+      </div>
+      <div class="instagram-grid">
+        <a href="#" class="instagram-item" aria-label="View on Instagram">
+          <img src="static/images/349eb3_4a8a8b5da85d45b58075faca240090bf~mv2.jpg" alt="" loading="lazy" width="300" height="300">
+        </a>
+        <a href="#" class="instagram-item" aria-label="View on Instagram">
+          <img src="static/images/349eb3_4bef0efe34a04b6282ee9937a59f320c~mv2.jpg" alt="" loading="lazy" width="300" height="300">
+        </a>
+        <a href="#" class="instagram-item" aria-label="View on Instagram">
+          <img src="static/images/349eb3_7cc66c54d78f4225a49b450829a5486c~mv2.jpg.jpeg" alt="" loading="lazy" width="300" height="300">
+        </a>
+        <a href="#" class="instagram-item" aria-label="View on Instagram">
+          <img src="static/images/349eb3_debc0999e4294dbe964bdb62c4a391ba~mv2.jpg.jpeg" alt="" loading="lazy" width="300" height="300">
+        </a>
+        <a href="#" class="instagram-item" aria-label="View on Instagram">
+          <img src="static/images/349eb3_ffc9f7f61e524c9b866440a1b60cc5c3~mv2.jpg" alt="" loading="lazy" width="300" height="300">
+        </a>
+        <a href="#" class="instagram-item" aria-label="View on Instagram">
+          <img src="static/images/349eb3_d7cb8481fef345d78b18836af715b0da~mv2.jpg" alt="" loading="lazy" width="300" height="300">
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <!-- Shared footer (injected by static/js/components.js) -->
+  <div id="footer-placeholder">
+  <!-- Vasthram — Shared Footer Component
+       Injected by static/js/components.js into <div id="footer-placeholder"></div>
+       Clean 5-column layout. See "Footer" section in static/css/styles.css. -->
+
+  <footer class="site-footer" id="contact">
+    <div class="container">
+      <div class="footer-inner">
+
+        <!-- Column 1 — Brand (wider) -->
+        <div class="footer-brand">
+          <img src="static/images/LOGO.png" alt="The Bhoomi Edit" class="footer-logo">
+          <p class="footer-brand-copy">
+            Handloom sarees crafted with generations of expertise, from the looms of India to your doorstep.
+          </p>
+          <div class="footer-social">
+            <a href="#" aria-label="Instagram">
+              <svg viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+            </a>
+            <a href="#" aria-label="Facebook">
+              <svg viewBox="0 0 24 24"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+            </a>
+            <a href="#" aria-label="Pinterest">
+              <svg viewBox="0 0 24 24"><path d="M12 0a12 12 0 0 0-4.373 23.166c-.105-.943-.2-2.39.04-3.42.22-.93 1.4-5.93 1.4-5.93s-.357-.715-.357-1.772c0-1.661.962-2.901 2.16-2.901 1.019 0 1.51.764 1.51 1.68 0 1.024-.652 2.554-.988 3.973-.282 1.187.595 2.156 1.766 2.156 2.12 0 3.75-2.236 3.75-5.464 0-2.856-2.054-4.853-4.989-4.853-3.398 0-5.39 2.549-5.39 5.184 0 1.026.394 2.128.888 2.726a.36.36 0 0 1 .083.343c-.091.379-.293 1.187-.333 1.353-.052.218-.172.265-.398.16-1.485-.692-2.413-2.865-2.413-4.612 0-3.754 2.728-7.205 7.866-7.205 4.126 0 7.336 2.94 7.336 6.871 0 4.103-2.586 7.405-6.179 7.405-1.207 0-2.342-.626-2.731-1.366l-.742 2.834c-.269 1.034-.995 2.33-1.482 3.118A12 12 0 1 0 12 0z"/></svg>
+            </a>
+            <a href="#" aria-label="WhatsApp">
+              <svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Column 2 — Shop -->
+        <div class="footer-col">
+          <h4>Shop</h4>
+          <a href="products.html?filter=new">New Arrivals</a>
+          <a href="products.html">Sarees</a>
+          <a href="index.html#collections">Collections</a>
+        </div>
+
+        <!-- Column 3 — Customer Care -->
+        <div class="footer-col">
+          <h4>Customer Care</h4>
+          <a href="#shipping">Shipping</a>
+          <a href="#returns">Returns</a>
+          <a href="#faq">FAQs</a>
+          <a href="mailto:hello@thebhoomiedit.com">Contact</a>
+        </div>
+
+        <!-- Column 4 — About -->
+        <div class="footer-col">
+          <h4>About</h4>
+          <a href="#our-story">Our Story</a>
+          <a href="#journal">Journal</a>
+          <a href="#craftsmanship">Craftsmanship</a>
+        </div>
+
+        <!-- Column 5 — Policies -->
+        <div class="footer-col">
+          <h4>Policies</h4>
+          <a href="#privacy">Privacy Policy</a>
+          <a href="#terms">Terms</a>
+          <a href="#refunds">Refund Policy</a>
+        </div>
+
+      </div>
+
+      <!-- Newsletter Strip -->
+      <div class="footer-newsletter">
+        <p class="footer-newsletter-copy">A quiet note from us, once in a while.</p>
+        <form class="newsletter-form" aria-label="Newsletter signup">
+          <label for="footer-email" class="sr-only">Email address</label>
+          <input type="email" id="footer-email" placeholder="Your email address" required autocomplete="email">
+          <button type="submit">Subscribe</button>
+        </form>
+      </div>
+
+    </div>
+
+    <!-- Copyright Row -->
+    <div class="footer-bottom">
+      <div class="container">
+        &copy; 2026 The Bhoomi Edit. All rights reserved. Made with love for handloom.
+      </div>
+    </div>
+  </footer>
+  </div>
+
+  <script src="static/js/components.js"></script>
+  <script src="static/js/script.js"></script>
+</body>
+</html>
